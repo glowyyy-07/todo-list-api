@@ -40,7 +40,7 @@ todo-list-api/
 │   ├── auth.go
 │   ├── service.go
 │   └── todo.go
-├── .env.example
+├── .env ← buat manual, tidak ikut repo
 ├── .gitignore
 ├── go.mod
 ├── go.sum
@@ -64,11 +64,7 @@ go mod download
 
 **3. Konfigurasi environment**
 
-Salin file `.env.example` menjadi `.env`:
-
-```bash
-cp .env.example .env
-```
+Buat file `.env`
 
 Isi nilai yang sesuai di file `.env`:
 
